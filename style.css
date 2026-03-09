@@ -1,0 +1,94 @@
+/* Общие стили для тела страницы */
+body {
+    /* Исправлено: Seogoe -> Segoe */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* Исправлено: linear-gradient должен быть через запятую, а не rgb */
+    background: linear-gradient(135deg, #ffe6ff, #ffb3ff);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    /* Исправлено: hv -> vh (viewport height) */
+    min-height: 100vh;
+    margin: 0;
+    padding: 40px 20px;
+    color: #000000;
+}
+
+h1 {
+    font-size: 2.5rem;
+    color: #ff00ff;
+    /* Исправлено: rgba(0, 0, 0, 0, 1) -> rgba(0, 0, 0, 0.1) (лишняя запятая) */
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+    margin-top: 40px;
+    text-align: center;
+}
+
+/* Исправлено: tupe -> type */
+input[type="text"], select, button {
+    padding: 12px 16px;
+    margin: 10px 0;
+    font-size: 1rem;
+    border-radius: 12px;
+    outline: none;
+    transition: all 0.3s ease;
+    width: 200px;
+    text-align: center;
+    border: 2px solid #ff99ff;
+}
+
+/* Стили для кнопки отдельно */
+button {
+    background-color: #ff00ff;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    width: auto;
+    padding: 12px 30px;
+}
+
+button:hover {
+    background-color: #cc00cc;
+    transform: scale(1.05);
+}
+
+/* Стили для поля вывода */
+#output {
+    margin-top: 30px;
+    padding: 20px;
+    font-size: 1.5rem;
+    text-align: center;
+    min-height: 60px;
+    border-radius: 15px;
+    background-color: rgba(255, 255, 255, 0.7);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+}
+
+/* Стили для конфетти */
+.confetti {
+    position: fixed;
+    top: -10px;
+    width: 10px;
+    height: 10px;
+    background-color: #ff00ff;
+    opacity: 0.8;
+    border-radius: 50%;
+    z-index: 9999;
+    pointer-events: none;
+    animation-name: fall;
+    animation-timing-function: linear;
+}
+
+/* Убираем дублирование height */
+
+
+@keyframes fall {
+    0% {
+        transform: translateY(0) rotate(0deg);
+    }
+    100% {
+        transform: translateY(100vh) rotate(360deg);
+    }
+}
